@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Research Project</title>
+    <!--Import Boostrap libraries-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</head>
+
+<body class="body">
+    <div class="container-lg">
+
+        <!--Navbar-->
+        <nav class="navbar navbar-expand-lg navbar-dark nb-background-color">
+            <!-- lg = large breakpoint, navbar-dark = makes the text light-->
+            <div class = "container">
+                <a href = "index.html" class = "navbar-brand">
+                    <img src="img/droplet.png" alt="Water Logo" class="d-inline-block align-text-top w-50" >
+                </a>
+
+                <!--Hamburger Menu Button-->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!--Collapsible navbar menu with custom hover-->
+                <div class="collapse navbar-collapse" id="navmenu">
+                    <!--Links to hamburger menu button-->
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a href ="authors.html" class="nav-link hover-underline-animation nbMenuItem">Authors</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href ="procedure.html" class="nav-link hover-underline-animation nbMenuItem">Procedure</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href ="results.html" class="nav-link hover-underline-animation nbMenuItem">Results</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!--How to Use the SEnsor-->
+        <section class="procedure">
+            <div class="container">
+                <br>
+                <div class="text-center">
+                    <h1>Procedure</h1>
+                    <h2>Using a numbered list, describe your procedure</h2>
+                </div>
+
+                <hr><br>
+
+                <table class="table table-hover text-center table-light table-bordered border-dark-subtle">
+                    <thead>
+                        <tr class="table-primary">
+                            <th><h3>Step</h3></th>
+                            <th><h3>Description</h3></th>
+                            <th><h3>Image</h3></th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-group-divider">
+                        <tr class="align-middle">
+                            <th scope="row" class="table-secondary">
+                                <h3>1</h3>
+                            </th> <!--scope="row" specifies a row header cell-->
+                            <td>
+                                <h3 class="howTo">Start Python Flask server</h3>
+                            </td>
+                            <td class="text-center"><img src="img/python-logo.png"></td>
+                        </tr> <!--End of 1st row-->
+
+                        <tr class="align-middle">
+                            <th scope="row" class="table-secondary">
+                                <h3>2</h3>
+                            </th> <!--scope="row" specifies a row header cell-->
+                            <td>
+                                <h3 class="howTo">Add description here</h3>
+                            </td>
+                            <td class="text-center"><img src="img/python-logo.png"></td>
+                        </tr> <!--End of 2nd row-->
+
+                        <tr class="align-middle">
+                            <th scope="row" class="table-secondary">
+                                <h3>3</h3>
+                            </th> <!--scope="row" specifies a row header cell-->
+                            <td>
+                                <h3 class="howTo">Add description here</h3>
+                            </td>
+                            <td class="text-center"><img src="img/python-logo.png"></td>
+                        </tr> <!--End of 3rd row-->
+
+                        <tr class="align-middle">
+                            <th scope="row" class="table-secondary">
+                                <h3>4</h3>
+                            </th> <!--scope="row" specifies a row header cell-->
+                            <td>
+                                <h3 class="howTo">Add description here</h3>
+                            </td>
+                            <td class="text-center"><img src="img/python-logo.png"></td>
+                        </tr> <!--End of 4th row-->
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+    </div>
+</body>
+
+</html>
